@@ -1,3 +1,4 @@
+YouTube walkthrough: https://www.youtube.com/watch?v=S9WUmdWByb4
 # Shopping List with Immer
 
 App manages complex React State using the useImmer hook from the Immer library. This utility facilitates easier and more readable state updates for nested structures by allowing developers to work with a "draft" state that tracks changes and handles immutability.
